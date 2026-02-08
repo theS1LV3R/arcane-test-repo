@@ -1,0 +1,11 @@
+services:
+  test:
+    image: debian:13
+    entrypoint: /test-entrypoint.sh
+    env_file: [.env]
+    volumes:
+      - ./test-entrypoint.sh:/test-entrypoint.sh
+      - ./file1:/file1
+      - ./directory:/directory
+
+
